@@ -84,7 +84,7 @@ const page = () => {
 
 
             <div className="flex justify-center items-center rounded">
-          <button className="text-black rounded bg-red-200 px-2 py-3 fo" type="submit">SUBMIT</button>
+          <button className="text-black rounded bg-red-200 hover:bg-red-400 transition-colors px-2 py-3 " type="submit">SUBMIT</button>
           </div>
         </form>
 
