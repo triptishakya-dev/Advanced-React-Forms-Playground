@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "React Form Practice",
   description:
-    "A practice React form project built to understand and explore different form fields, validations, and form handling concepts in React.",
+    "A  React form project built to understand and explore different form fields, validations, and form handling concepts in React.",
 };
 
 export default function RootLayout({
